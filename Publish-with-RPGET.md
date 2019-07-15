@@ -16,7 +16,7 @@ Otherwise its not Possible to execute your encrypted App.
 Here for you should try the free Virus Detection Tool "https://www.virustotal.com" - if there are false/positives - please ask the Vendor to get it out of the signature Database...
 
 
-### 3. At last you should know that it is possible that the SmartScreen is popop in windows 10.
+### 3. At last you should know that it is possible that the SmartScreen is popup in windows 10.
 
 To Prevent this use the signature Tool from Microsoft: 
 

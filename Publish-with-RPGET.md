@@ -18,4 +18,6 @@ Here for you should try the free Virus Detection Tool "https://www.virustotal.co
 
 ### 3. At last you should know that it is possible that the SmartScreen is popop in windows 10.
 
-To Prevent this use the signature Tool from Microsoft: https://docs.microsoft.com/en-us/windows/win32/win_cert/using-the-windows-app-certification-kit
+To Prevent this use the signature Tool from Microsoft: 
+
+https://docs.microsoft.com/en-us/windows/win32/win_cert/using-the-windows-app-certification-kit

@@ -7,7 +7,7 @@
 
 RPGET was made to encrypt PHPGTK Apps. And its fully named as "Roberts PHP-GTK Encryption Tool".
 
-![picture](https://rpget.beran-solutions.de/pic.png)
+![picture](https://rpget.beran-solutions.de/main_pic.png)
 
 You can get the newest Version [here](https://github.com/subabrain/RPGET) on GitHub.
 

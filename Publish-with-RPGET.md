@@ -13,7 +13,9 @@ Otherwise its not Possible to execute your encrypted App.
 
 ### 2. You need to know, that its possible some Malware Scanner are false/positive alerts
 
-Here for you should try the free Virus Detection Tool "https://www.virustotal.com" - if there are false/positives - please ask the Vendor to get it out of the signature Database...
+First - make a sign to your .exe file - how this works - see below
+
+Further - you should try the free Virus Detection Tool "https://www.virustotal.com" - if there are false/positives - please ask the Vendor to get it out of the signature Database...
 
 
 ### 3. At last you should know that it is possible that the SmartScreen is popup in windows 10.
@@ -26,6 +28,19 @@ OR
 
 Make a Self signed cert:
 
-http://woshub.com/how-to-sign-powershell-script-with-a-code-signing-certificate/
+works like this (in Powershell with Adminrights):
 
-http://woshub.com/how-to-create-self-signed-certificate-with-powershell/
+***
+
+
+`$cert = @(Get-ChildItem -Path Cert:\CurrentUser\My -CodeSigningCert)[0]`
+
+`Set-AuthenticodeSignature -Certificate $cert -FilePath PathToYour.Exe -IncludeChain All -TimeStampServer "http://timestamp.verisign.com/scripts/timstamp.dll"`
+
+
+***
+
+
+OR
+
+buy one ;)

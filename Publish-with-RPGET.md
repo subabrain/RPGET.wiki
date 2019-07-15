@@ -1,5 +1,3 @@
-## The following you need to know about, when you publish your with rpget encrypted App.
-
 
 ### 1. You must include the following extensions for Windows in your Setup (f.e. InnoSetup):
 

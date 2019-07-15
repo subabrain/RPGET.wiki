@@ -1,4 +1,3 @@
-# Welcome to the RPGET Documentation
 
 **Here you can get Help with RPGET.**
 

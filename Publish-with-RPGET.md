@@ -26,4 +26,4 @@ OR
 
 Make a Self signed cert:
 
-http://woshub.com/how-to-create-self-signed-certificate-with-powershell/
+http://woshub.com/how-to-sign-powershell-script-with-a-code-signing-certificate/

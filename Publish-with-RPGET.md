@@ -1,5 +1,6 @@
 ## The following you need to know about, when you publish your with rpget encrypted App.
 
+
 ### 1. You must include the following extensions for Windows in your Setup (f.e. InnoSetup):
 
 https://www.microsoft.com/de-de/download/details.aspx?id=5555
@@ -10,4 +11,10 @@ https://go.microsoft.com/fwlink/?LinkId=746571
 
 Otherwise its not Possible to execute your encrypted App.
 
-### 2. 
+
+### 2. You need to know, that its possible some Malware Scanner are false/positive alerts
+
+Here for you should try the free Virus Detection Tool "https://www.virustotal.com" - if there are false/positives - please ask the Vendor to get it out of the signature Database...
+
+
+### 3. 

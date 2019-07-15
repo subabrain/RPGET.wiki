@@ -21,3 +21,9 @@ Here for you should try the free Virus Detection Tool "https://www.virustotal.co
 To Prevent this use the signature Tool from Microsoft: 
 
 https://docs.microsoft.com/en-us/windows/win32/win_cert/using-the-windows-app-certification-kit
+
+OR
+
+Make a Self signed cert:
+
+http://woshub.com/how-to-create-self-signed-certificate-with-powershell/
